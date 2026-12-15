@@ -22,24 +22,35 @@ hr{border:0;border-top:1px solid var(--rule);margin:28px 0}
 <body>
 <main>
 <header><img src="icon-180.png" alt=""><div><h1>Política de Privacidade</h1><span class="m">Nav Mil · navegação terrestre offline</span></div></header>
-<p class="m">Última atualização: 26 de novembro de 2026</p>
+<p class="m">Última atualização: 12 de dezembro de 2026</p>
 
-<p>O Nav Mil foi feito para funcionar sem conta e sem nuvem. <b>O app não coleta, não armazena em servidores e não compartilha dados pessoais.</b> Não há cadastro, login, anúncios nem ferramentas de análise ou rastreamento.</p>
+<p>O Nav Mil foi feito para funcionar sem conta. <b>Nada do que você cria sai do aparelho por conta própria.</b> A única função que envia a sua posição é a Equipe no mapa, desligada por padrão e explicada abaixo. Não há cadastro, login, anúncios nem ferramentas de análise ou rastreamento.</p>
 
 <h2>O que fica no seu aparelho</h2>
 <p>Pontos, rotas, áreas, trajetos gravados, fotos, notas de voz, cartas importadas, mapas baixados e configurações ficam <b>somente no seu aparelho</b>, num banco de dados criptografado. O desenvolvedor não tem acesso a nada disso.</p>
 
 <h2>Localização (GPS)</h2>
-<p>A sua posição é usada para mostrar você no mapa, navegar, medir distâncias e gravar trajetos. A localização em segundo plano é usada <b>apenas</b> quando você inicia a gravação de um trajeto, para continuar registrando com a tela bloqueada. A localização é processada no aparelho e nunca é enviada a nós.</p>
+<p>A sua posição é usada para mostrar você no mapa, navegar, medir distâncias e gravar trajetos. A localização em segundo plano é usada <b>apenas</b> quando você inicia a gravação de um trajeto ou liga o compartilhamento com a equipe, para continuar com a tela bloqueada. Fora da Equipe no mapa, a localização é processada só no aparelho.</p>
+
+<h2>Equipe no mapa (opcional)</h2>
+<p>Se você criar ou entrar numa equipe e escolher compartilhar, o app envia a cada poucos segundos a sua última posição, velocidade, direção, altitude e o nome e a cor que você escolheu, para que a equipe veja você no mapa.</p>
+<ul>
+<li>Esses dados são <b>cifrados no seu celular</b> (AES-256) com uma chave tirada do código da equipe. Só quem tem o código consegue ler. Nem o desenvolvedor nem o servidor conseguem.</li>
+<li>O servidor (Supabase, em São Paulo) guarda apenas a <b>última</b> posição cifrada de cada pessoa. Não há histórico.</li>
+<li>Ela é apagada quando você para, quando sai da equipe ou quando termina o prazo escolhido; sem contato, some em até 24 horas.</li>
+<li>Como em qualquer serviço na internet, o servidor registra o endereço IP das conexões por um período limitado.</li>
+<li>No iPhone, com a localização em "Sempre", o envio continua com a tela bloqueada enquanto o compartilhamento estiver ligado.</li>
+</ul>
 
 <h2>Câmera, fotos e microfone</h2>
-<p>São usados apenas quando você decide anexar uma foto ou uma nota de voz a um ponto. Os arquivos ficam no aparelho.</p>
+<p>São usados apenas quando você decide anexar uma foto ou uma nota de voz a um ponto, fazer um croqui ou calibrar a imagem de um mapa. Os arquivos ficam no aparelho.</p>
 
 <h2>Serviços de terceiros usados pela internet</h2>
 <p>Quando há conexão, o app busca dados de serviços públicos:</p>
 <ul>
 <li><b>Imagens de mapa</b> (satélite, topográfico, ruas) dos provedores escolhidos por você, como Esri, OpenStreetMap e OpenTopoMap.</li>
 <li><b>Rota automática e busca de endereços:</b> serviços do OpenStreetMap. São enviados só os pontos de origem e destino ou o texto buscado.</li>
+<li><b>Estradas e trilhas para rota sem internet:</b> quando você baixa uma área, o app pede ao OpenStreetMap as vias daquela região. É enviado só o retângulo da área escolhida. Depois, a rota é calculada no próprio aparelho.</li>
 <li><b>Altitude do terreno</b> (desnível e declividade): dados públicos de elevação.</li>
 </ul>
 <p>Esses provedores recebem as requisições como qualquer site recebe uma visita (endereço IP e área do mapa pedida). O app não envia o seu nome, conta ou identificador. Cada provedor tem a sua própria política de privacidade.</p>
